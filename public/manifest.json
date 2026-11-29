@@ -1,0 +1,16 @@
+{
+  "short_name": "XmasTrains",
+  "name": "Jonah's USA Christmas Trains Atlas",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/svg+xml"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#eff6ff",
+  "theme_color": "#dc2626",
+  "display": "standalone",
+  "orientation": "landscape"
+}
